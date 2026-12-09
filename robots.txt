@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--ozguveninaat-dnc.com/sitemap.xml
